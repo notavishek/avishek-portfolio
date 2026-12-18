@@ -34,8 +34,7 @@ export default function HomePage() {
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-[17px]">
-              I’m <strong className="font-medium text-ink">{PROFILE.name}</strong> (
-              <span className="font-mono text-sm text-ink">@{PROFILE.handle}</span>), Co-Founder
+              I’m <strong className="font-medium text-ink">{PROFILE.name}</strong>, Co-Founder
               &amp; Software Engineer at{' '}
               <a
                 href={PROFILE.links.qbitkernels}

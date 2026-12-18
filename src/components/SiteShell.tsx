@@ -172,7 +172,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 hover:text-accent"
                   >
-                    GitHub (@{PROFILE.handle}) <ArrowUpRight className="h-3 w-3" />
+                    GitHub <ArrowUpRight className="h-3 w-3" />
                   </a>
                 </li>
                 <li>

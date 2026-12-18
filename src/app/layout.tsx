@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     template: `%s — ${PROFILE.name}`,
   },
   description:
-    'Portfolio of Avishek Das (@notavishek), Software Engineer and Co-Founder at QbitKernels in Chattogram, Bangladesh. Building full-stack web platforms, secure Node.js microservices, Chrome MV3 extensions, real-time apps, and multilingual NLP models.',
+    'Portfolio of Avishek Das, Software Engineer and Co-Founder at QbitKernels in Chattogram, Bangladesh. Building full-stack web platforms, secure Node.js microservices, Chrome MV3 extensions, real-time apps, and multilingual NLP models.',
   applicationName: `${PROFILE.name} — Portfolio`,
   authors: [{ name: PROFILE.name, url: SITE_URL }],
   creator: PROFILE.name,

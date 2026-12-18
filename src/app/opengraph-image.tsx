@@ -71,7 +71,7 @@ export default function OpenGraphImage() {
             color: '#5C5A54',
           }}
         >
-          <span>CHATTOGRAM, BD · @NOTAVISHEK</span>
+          <span>CHATTOGRAM, BD · SOFTWARE ENGINEER</span>
           <span style={{ color: '#1A365D', fontWeight: 700 }}>&ldquo;{PROFILE.motto}&rdquo;</span>
         </div>
       </div>
