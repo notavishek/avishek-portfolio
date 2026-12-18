@@ -8,6 +8,7 @@ import { LiveClock } from '@/components/LiveClock';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import { BriefAssistant } from '@/components/BriefAssistant';
 import { MagneticWrap, ScrambleText } from '@/components/TactilePrimitives';
+import { BrandMark } from '@/components/BrandMark';
 
 interface BriefContextValue {
   openBrief: (opts?: { prompt?: string; mode?: 'ask' | 'match' }) => void;
@@ -58,8 +59,9 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
           <div className="flex items-center gap-4">
             <Link
               href="/"
-              className="font-mono text-xs font-medium uppercase tracking-[0.16em] text-ink transition-colors hover:text-accent"
+              className="inline-flex items-center gap-2.5 font-mono text-xs font-medium uppercase tracking-[0.16em] text-ink transition-colors hover:text-accent"
             >
+              <BrandMark className="h-6 w-6 shrink-0" />
               <ScrambleText text="AVISHEK DAS" />
             </Link>
             <span className="hidden h-3.5 w-px bg-line sm:inline-block" aria-hidden="true" />
