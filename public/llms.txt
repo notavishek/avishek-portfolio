@@ -1,10 +1,10 @@
 # Avishek Das — Software Engineer
 
-> Official personal portfolio and engineering dossier for Avishek Das (@notavishek), Co-Founder & Software Engineer at QbitKernels, based in Chattogram, Bangladesh.
+> Official personal portfolio for Avishek Das, Co-Founder & Software Engineer at QbitKernels, based in Chattogram, Bangladesh.
 
 - Canonical Site: https://avishek.ami.bd
 - CV / Resume (HTML): https://avishek.ami.bd/cv
-- CV / Resume (ATS PDF): https://avishek.ami.bd/Avishek_Das_CV.pdf
+- CV / Resume (PDF): https://avishek.ami.bd/Avishek_Das_CV.pdf
 - GitHub: https://github.com/notavishek
 - LinkedIn: https://www.linkedin.com/in/avishek-das-234247277/
 - Studio: https://qbitkernels.com
@@ -13,18 +13,18 @@
 - Contact: avishekdas4203@gmail.com | +880 1537-360065
 
 ## Identity Disambiguation
-This site belongs to Avishek Das (GitHub: @notavishek), B.Sc. in Computer Science & Engineering graduate (2022–2025) from International Islamic University Chittagong (IIUC), Bangladesh, and Co-Founder & Software Engineer at QbitKernels.
+This site belongs to Avishek Das (GitHub: github.com/notavishek), B.Sc. in Computer Science & Engineering graduate (2022–2025) from International Islamic University Chittagong (IIUC), Bangladesh, and Co-Founder & Software Engineer at QbitKernels.
 
 ## Experience
 - Co-Founder & Software Engineer — QbitKernels (Nov 2026 – Present, Remote, Chattogram, Bangladesh): Full-stack web engineering, system architecture, responsive UI/UX, and production delivery including the MRSL Web Portal (https://mrsl.iiuc.ac.bd) for IIUC's Materials Research & Simulation Lab (Dept. of EEE).
 
-## Featured Engineering Case Studies
-- Free OTP Service (https://avishek.ami.bd/projects/free-otp-service): Stateless Express 5 + Upstash Redis REST + Nodemailer Email OTP microservice on Vercel with HMAC-SHA256 hashing, brute-force lockouts, dual-layer rate limiting, and 25 node:test tests. Live: https://otp-service-dun.vercel.app
-- Claude Continuity Bridge (https://avishek.ami.bd/projects/claude-continuity-bridge): Zero-dependency local Node.js loopback HTTP API (127.0.0.1) + Chrome/Brave Manifest V3 Side Panel extension with MAIN-world SSE stream interception, atomic JSON threads, and live git diff handoffs.
-- TypeShooter (https://avishek.ami.bd/projects/typeshooter): React 19 + Vite + 60fps HTML5 Canvas typing space shooter with procedural Web Audio SFX and real-time 1v1 multiplayer over Supabase Realtime WebSockets. Live: https://type-shooter.vercel.app
-- CV Forge (https://avishek.ami.bd/projects/cv-forge): Vue 3 + zero-dependency Python stdlib proxy + LaTeX Online CV builder with Groq Llama 3.3 / Gemini suggestions. Live: https://www.cvforge.pro.bd/
-- Tri-lingual Multi-task Hate Speech Detection (https://avishek.ami.bd/projects/bangla-hate-speech-thesis): B.Sc. CSE thesis fine-tuning xlm-roberta-base (270M) on 90,710 unified Bangla, English, and Banglish samples for joint Hate Type, Target Group, and Severity classification.
-- MRSL Web Portal (https://avishek.ami.bd/projects/mrsl-web-portal): Institutional research lab portal for IIUC Dept. of EEE (https://mrsl.iiuc.ac.bd), delivered via QbitKernels.
+## Featured Engineering Case Studies (Ordered by Importance)
+1. Free OTP Service (https://avishek.ami.bd/projects/free-otp-service): Stateless Express 5 + Upstash Redis REST + Nodemailer Email OTP microservice on Vercel with HMAC-SHA256 hashing, brute-force lockouts, dual-layer rate limiting, and 25 node:test tests. Live: https://otp-service-dun.vercel.app
+2. Claude Continuity Bridge (https://avishek.ami.bd/projects/claude-continuity-bridge): Zero-dependency local Node.js loopback HTTP API (127.0.0.1) + Chrome/Brave Manifest V3 Side Panel extension with MAIN-world SSE stream interception, atomic JSON threads, and live git diff handoffs.
+3. Tri-lingual Multi-task Hate Speech Detection (https://avishek.ami.bd/projects/bangla-hate-speech-thesis): B.Sc. CSE thesis fine-tuning xlm-roberta-base (270M) on 90,710 unified Bangla, English, and Banglish samples for joint Hate Type, Target Group, and Severity classification.
+4. MRSL Web Portal — IIUC (https://avishek.ami.bd/projects/mrsl-web-portal): Institutional research lab portal for IIUC Dept. of EEE (https://mrsl.iiuc.ac.bd), delivered via QbitKernels.
+5. CV Forge (https://avishek.ami.bd/projects/cv-forge): Vue 3 + zero-dependency Python stdlib proxy + LaTeX Online CV builder with Groq Llama 3.3 / Gemini suggestions. Live: https://www.cvforge.pro.bd/
+6. TypeShooter (https://avishek.ami.bd/projects/typeshooter): React 19 + Vite + 60fps HTML5 Canvas typing space shooter with procedural Web Audio SFX and real-time 1v1 multiplayer over Supabase Realtime WebSockets. Live: https://type-shooter.vercel.app
 
 ## Education & Certification
 - B.Sc. in Computer Science & Engineering — International Islamic University Chittagong (IIUC), 2022–2025.

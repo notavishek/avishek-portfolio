@@ -2,23 +2,43 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, ArrowUpRight, FileDown } from 'lucide-react';
 import { CERTIFICATIONS, EDUCATION, EXPERIENCE, PROFILE, PROJECTS, SITE_URL, SKILLS } from '@/data/profile';
+import { buildCvJsonLd } from '@/lib/seo';
 import { MagneticWrap } from '@/components/TactilePrimitives';
 
 export const metadata: Metadata = {
   title: 'CV / Resume',
   description:
-    'ATS-friendly Software Engineer CV and downloadable LaTeX PDF resume for Avishek Das — Full-Stack, Backend Systems, and Applied AI/NLP.',
+    'Software Engineer CV and downloadable PDF resume for Avishek Das — Co-Founder at QbitKernels, B.Sc. CSE (IIUC), full-stack, systems & applied AI.',
   alternates: { canonical: `${SITE_URL}/cv` },
+  openGraph: {
+    type: 'profile',
+    url: `${SITE_URL}/cv`,
+    title: `CV / Resume — ${PROFILE.name}`,
+    description:
+      'Software Engineer CV and downloadable PDF resume for Avishek Das — Full-Stack, Backend Systems, and Applied AI.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: `CV / Resume — ${PROFILE.name}`,
+    description:
+      'Software Engineer CV and downloadable PDF resume for Avishek Das — Full-Stack, Backend Systems, and Applied AI.',
+  },
 };
 
 export default function CvPage() {
+  const jsonLd = buildCvJsonLd();
   const cvSlugs = ['free-otp-service', 'claude-continuity-bridge', 'cv-forge', 'typeshooter'];
   const featuredCvProjects = cvSlugs
     .map((slug) => PROJECTS.find((p) => p.slug === slug))
     .filter((p): p is (typeof PROJECTS)[number] => Boolean(p));
 
   return (
-    <article className="py-12 sm:py-16">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <article className="py-12 sm:py-16">
       <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-line pb-6">
         <div>
           <Link
@@ -209,5 +229,6 @@ export default function CvPage() {
         </section>
       </div>
     </article>
+    </>
   );
 }

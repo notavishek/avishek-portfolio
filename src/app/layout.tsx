@@ -38,11 +38,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${PROFILE.name} — Software Engineer | Full-Stack, Systems & Applied AI`,
+    default: `${PROFILE.name} — Software Engineer (Full-Stack & AI)`,
     template: `%s — ${PROFILE.name}`,
   },
   description:
-    'Portfolio of Avishek Das, Software Engineer and Co-Founder at QbitKernels in Chattogram, Bangladesh. Building full-stack web platforms, secure Node.js microservices, Chrome MV3 extensions, real-time apps, and multilingual NLP models.',
+    'Avishek Das — Software Engineer & Co-Founder at QbitKernels (Bangladesh). Full-stack web platforms, secure Node.js APIs, Chrome MV3 systems, and applied NLP.',
   applicationName: `${PROFILE.name} — Portfolio`,
   authors: [{ name: PROFILE.name, url: SITE_URL }],
   creator: PROFILE.name,
@@ -73,8 +73,9 @@ export const metadata: Metadata = {
     username: PROFILE.handle,
     url: SITE_URL,
     siteName: `${PROFILE.name} — Software Engineer`,
-    title: `${PROFILE.name} — Software Engineer | Full-Stack, Systems & Applied AI`,
-    description: PROFILE.about,
+    title: `${PROFILE.name} — Software Engineer (Full-Stack & AI)`,
+    description:
+      'Software Engineer & Co-Founder at QbitKernels building full-stack web platforms, secure serverless APIs, Chrome MV3 tools, and multilingual NLP models.',
     locale: 'en_US',
   },
   twitter: {

@@ -9,7 +9,8 @@ export function buildHomeJsonLd() {
         '@id': `${SITE_URL}/#website`,
         url: SITE_URL,
         name: `${PROFILE.name} — Software Engineer`,
-        description: PROFILE.about,
+        description:
+          'Avishek Das — Software Engineer & Co-Founder at QbitKernels building full-stack web platforms, secure Node.js microservices, Chrome MV3 systems, and applied NLP.',
         inLanguage: 'en-US',
         publisher: { '@id': `${SITE_URL}/#person` },
       },
@@ -30,7 +31,12 @@ export function buildHomeJsonLd() {
         familyName: PROFILE.lastName,
         alternateName: PROFILE.handle,
         url: SITE_URL,
-        image: `${SITE_URL}${PROFILE.photoPath}`,
+        mainEntityOfPage: SITE_URL,
+        image: {
+          '@type': 'ImageObject',
+          url: `${SITE_URL}${PROFILE.photoPath}`,
+          caption: `${PROFILE.name} — ${PROFILE.headline}`,
+        },
         email: `mailto:${PROFILE.email}`,
         telephone: PROFILE.phone,
         jobTitle: PROFILE.headline,
@@ -39,6 +45,10 @@ export function buildHomeJsonLd() {
           '@type': 'PostalAddress',
           addressLocality: 'Chattogram',
           addressCountry: 'BD',
+        },
+        homeLocation: {
+          '@type': 'Place',
+          name: 'Chattogram, Bangladesh',
         },
         sameAs: [
           PROFILE.links.github,
@@ -53,6 +63,7 @@ export function buildHomeJsonLd() {
         alumniOf: {
           '@type': 'CollegeOrUniversity',
           name: EDUCATION.institution,
+          url: 'https://www.iiuc.ac.bd/',
         },
         hasCredential: CERTIFICATIONS.map((c) => ({
           '@type': 'EducationalOccupationalCredential',
@@ -86,13 +97,47 @@ export function buildHomeJsonLd() {
       {
         '@type': 'ItemList',
         '@id': `${SITE_URL}/#projects`,
-        name: 'Featured Engineering Projects by Avishek Das',
+        name: 'Selected Engineering Projects by Avishek Das',
+        numberOfItems: PROJECTS.length,
         itemListElement: PROJECTS.map((project, idx) => ({
           '@type': 'ListItem',
           position: idx + 1,
           url: `${SITE_URL}/projects/${project.slug}`,
           name: project.title,
         })),
+      },
+    ],
+  };
+}
+
+export function buildCvJsonLd() {
+  const url = `${SITE_URL}/cv`;
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: 'CV / Resume', item: url },
+        ],
+      },
+      {
+        '@type': 'WebPage',
+        '@id': `${url}#webpage`,
+        url,
+        name: `CV / Resume — ${PROFILE.name}`,
+        description: `Software Engineer CV and downloadable PDF resume for ${PROFILE.name}.`,
+        isPartOf: { '@id': `${SITE_URL}/#website` },
+        mainEntity: { '@id': `${SITE_URL}/#person` },
+        inLanguage: 'en-US',
+      },
+      {
+        '@type': 'DigitalDocument',
+        name: `${PROFILE.name} — Software Engineer CV (PDF)`,
+        url: `${SITE_URL}${PROFILE.cvPath}`,
+        encodingFormat: 'application/pdf',
+        author: { '@id': `${SITE_URL}/#person`, '@type': 'Person', name: PROFILE.name, url: SITE_URL },
       },
     ],
   };
@@ -112,7 +157,7 @@ export function buildProjectJsonLd(project: ProjectItem) {
         ],
       },
       {
-        '@type': project.links.github ? 'SoftwareSourceCode' : 'CreativeWork',
+        '@type': project.links.github ? 'SoftwareSourceCode' : 'WebApplication',
         '@id': `${url}#work`,
         name: project.title,
         description: project.summary,
@@ -122,7 +167,9 @@ export function buildProjectJsonLd(project: ProjectItem) {
         keywords: project.seoKeywords.join(', '),
         ...(project.links.github ? { codeRepository: project.links.github } : {}),
         ...(project.links.live ? { sameAs: project.links.live } : {}),
-        programmingLanguage: project.stack,
+        ...(project.links.github
+          ? { programmingLanguage: project.stack }
+          : { applicationCategory: 'WebApplication', operatingSystem: 'Any' }),
       },
     ],
   };

@@ -21,22 +21,25 @@ export async function generateMetadata({
   if (!project) return {};
 
   const url = `${SITE_URL}/projects/${project.slug}`;
+  const rawDesc = `${project.tagline} Built by ${PROFILE.name}.`;
+  const description = rawDesc.length <= 158 ? rawDesc : `${project.tagline.slice(0, 155).trimEnd()}...`;
+
   return {
-    title: `${project.title} — Case Study`,
-    description: `${project.tagline} Built by ${PROFILE.name} (${project.stack.join(', ')}).`,
+    title: project.title,
+    description,
     keywords: project.seoKeywords,
     alternates: { canonical: url },
     openGraph: {
       type: 'article',
       url,
       title: `${project.title} — ${PROFILE.name}`,
-      description: project.summary,
+      description,
       authors: [PROFILE.name],
     },
     twitter: {
       card: 'summary_large_image',
       title: `${project.title} — ${PROFILE.name}`,
-      description: project.tagline,
+      description,
     },
   };
 }
