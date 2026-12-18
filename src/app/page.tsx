@@ -29,8 +29,8 @@ export default function HomePage() {
             </div>
 
             <h1 className="mt-5 font-serif text-4xl font-normal leading-[1.08] tracking-[-0.025em] text-ink sm:text-5xl lg:text-[58px]">
-              Full-stack web platforms,{' '}
-              <em className="italic text-accent">backend</em> systems, and applied NLP.
+              Practical <em className="italic text-accent">software</em> across web, systems, and
+              AI.
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-[17px]">
