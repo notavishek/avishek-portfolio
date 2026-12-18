@@ -38,7 +38,6 @@ export function buildHomeJsonLd() {
           caption: `${PROFILE.name} — ${PROFILE.headline}`,
         },
         email: `mailto:${PROFILE.email}`,
-        telephone: PROFILE.phone,
         jobTitle: PROFILE.headline,
         description: PROFILE.about,
         address: {

@@ -24,10 +24,10 @@ function buildDossierContext(): string {
   const skillsBlock = SKILLS.map((s) => `${s.group}: ${s.items.join(', ')}`).join('\n');
 
   return `
-PERSON: ${PROFILE.name} (@${PROFILE.handle})
+PERSON: ${PROFILE.name}
 ROLE: ${PROFILE.headline}
 LOCATION: ${PROFILE.location}
-EMAIL: ${PROFILE.email} | PHONE: ${PROFILE.phone}
+EMAIL: ${PROFILE.email}
 AVAILABILITY: ${PROFILE.availability}
 ABOUT: ${PROFILE.about}
 
@@ -170,7 +170,7 @@ function deterministicGroundedAnswer(query: string, mode: 'ask' | 'match'): AskR
     const bridge = PROJECTS.find((p) => p.slug === 'claude-continuity-bridge')!;
     return {
       answer:
-        'Avishek treats security and automated verification as core architecture rather than afterthoughts — demonstrated most clearly in Free OTP Service and Claude Continuity Bridge.',
+        'Avishek builds security controls and automated tests directly into his backend and systems work, shown in Free OTP Service and Claude Continuity Bridge.',
       bullets: [
         ...otp.highlights.slice(0, 3),
         bridge.highlights[3],
@@ -188,7 +188,7 @@ function deterministicGroundedAnswer(query: string, mode: 'ask' | 'match'): AskR
     const thesis = PROJECTS.find((p) => p.slug === 'bangla-hate-speech-thesis')!;
     return {
       answer:
-        'Avishek combines practical software engineering with applied NLP research — culminating in a 90,710-sample tri-lingual Transformer thesis and an 80-hour EDGE/CUET Machine Learning with Python credential.',
+        'Avishek combines software engineering with applied NLP research, including a 90,710-sample tri-lingual Transformer thesis and an 80-hour EDGE/CUET Machine Learning with Python certificate.',
       bullets: [
         ...thesis.highlights.slice(0, 3),
         `Certification: ${CERTIFICATIONS[0].title} (${CERTIFICATIONS[0].duration}, conducted by ${CERTIFICATIONS[0].conductedBy}, ID: ${CERTIFICATIONS[0].credentialId}).`,
@@ -204,9 +204,9 @@ function deterministicGroundedAnswer(query: string, mode: 'ask' | 'match'): AskR
 
   if (q.includes('contact') || q.includes('hire') || q.includes('available') || q.includes('location') || q.includes('email')) {
     return {
-      answer: `Avishek Das is based in ${PROFILE.location} and is ${PROFILE.availability.toLowerCase()}. You can reach him directly via email or inspect his PDF CV.`,
+      answer: `Avishek Das is based in ${PROFILE.location} and is ${PROFILE.availability.toLowerCase()}. You can reach him by email or view his CV directly.`,
       bullets: [
-        `Email: ${PROFILE.email} · Phone: ${PROFILE.phone}`,
+        `Email: ${PROFILE.email}`,
         `GitHub: github.com/${PROFILE.handle} · LinkedIn: linkedin.com/in/avishek-das-234247277`,
         `Education: ${EDUCATION.degree}, ${EDUCATION.institution} (${EDUCATION.period})`,
       ],
@@ -220,7 +220,7 @@ function deterministicGroundedAnswer(query: string, mode: 'ask' | 'match'): AskR
   return {
     answer: PROFILE.about,
     bullets: [
-      `Experience: ${EXPERIENCE[0].role} at ${EXPERIENCE[0].organization} (${EXPERIENCE[0].period}) — delivered MRSL Web Portal (mrsl.iiuc.ac.bd).`,
+      `Experience: ${EXPERIENCE[0].role} at ${EXPERIENCE[0].organization} (${EXPERIENCE[0].period}), including delivering the MRSL Web Portal (mrsl.iiuc.ac.bd).`,
       'Flagship builds: Free OTP Service (Express 5 + Redis + 25 tests), Claude Continuity Bridge (Zero-dep Node + Chrome MV3 SSE), TypeShooter (React 19 + 60fps Canvas + Supabase Realtime), and CV Forge (Vue 3 + Python + LaTeX).',
       `Research & Education: ${EDUCATION.degree} (${EDUCATION.shortName}, ${EDUCATION.period}) with a 90,710-sample XLM-RoBERTa hate speech thesis + EDGE/CUET ML Certification.`,
     ],
@@ -312,12 +312,12 @@ export async function POST(req: Request) {
 
     const systemPrompt = `You are the concise, factual Engineering Brief assistant on Avishek Das's portfolio (avishek.ami.bd).
 Rules:
-1. Answer ONLY using the verified dossier below. Never invent experience, metrics, CGPA, or clients.
+1. Answer ONLY using the verified profile context below. Never invent experience, metrics, CGPA, or clients.
 2. For QbitKernels, mention ONLY his role, high-level engineering/architecture/UI work, and MRSL Web Portal (mrsl.iiuc.ac.bd).
-3. Tone: crisp, understated, senior-engineering clarity — zero hype, zero emojis, zero filler.
-4. Return strict JSON with keys: "answer" (2-3 crisp sentences) and "bullets" (array of 2-4 concise technical proof points).
+3. Write in direct, plain human prose. Never use em-dashes, hype words, emojis, or filler. Never print @notavishek.
+4. Return strict JSON with keys: "answer" (2-3 direct sentences) and "bullets" (array of 2-4 concrete technical proof points).
 
-VERIFIED DOSSIER:
+VERIFIED PROFILE:
 ${buildDossierContext()}`;
 
     const userPrompt =

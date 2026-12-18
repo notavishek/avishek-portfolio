@@ -29,8 +29,8 @@ export default function HomePage() {
             </div>
 
             <h1 className="mt-5 font-serif text-4xl font-normal leading-[1.08] tracking-[-0.025em] text-ink sm:text-5xl lg:text-[58px]">
-              Engineering systems with{' '}
-              <em className="italic text-accent">precision</em>, restraint, and zero bloat.
+              Full-stack web platforms,{' '}
+              <em className="italic text-accent">backend</em> systems, and applied NLP.
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-[17px]">
@@ -44,8 +44,8 @@ export default function HomePage() {
               >
                 QbitKernels
               </a>
-              . I build full-stack web platforms, security-hardened microservices, browser extension
-              internals, and multilingual NLP models designed to hold up in production.
+              . I build web platforms, secure Node.js APIs, Chrome MV3 extensions, and multilingual
+              NLP models.
             </p>
 
             <HeroActions />
@@ -61,7 +61,7 @@ export default function HomePage() {
                 <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
                   PROFILE · SPEC 00
                 </span>
-                <span className="font-mono text-[10px] text-accent">VERIFIED</span>
+                <span className="font-mono text-[10px] text-accent">2026</span>
               </div>
               <div className="border-b border-line bg-paper p-3">
                 <div className="relative aspect-[5/4] w-full overflow-hidden border border-line bg-surface">
@@ -82,7 +82,7 @@ export default function HomePage() {
               <dl className="divide-y divide-line font-mono text-xs">
                 <div className="flex items-baseline justify-between gap-4 px-4 py-3">
                   <dt className="text-[10px] uppercase tracking-wider text-muted">Status</dt>
-                  <dd className="text-right text-ink">Open · Remote / NA</dd>
+                  <dd className="text-right text-ink">Open · Remote</dd>
                 </div>
                 <div className="flex items-baseline justify-between gap-4 px-4 py-3">
                   <dt className="text-[10px] uppercase tracking-wider text-muted">Role</dt>
@@ -98,9 +98,6 @@ export default function HomePage() {
                 </div>
                 <div>
                   <CopyStampRow label="Email" value={PROFILE.email} />
-                </div>
-                <div>
-                  <CopyStampRow label="Phone" value={PROFILE.phone} />
                 </div>
                 <div className="bg-paper/60 px-4 py-3">
                   <dt className="text-[10px] uppercase tracking-wider text-muted">Ethos</dt>
@@ -131,7 +128,7 @@ export default function HomePage() {
               id="experience-heading"
               className="mt-2 font-serif text-3xl font-normal tracking-tight text-ink"
             >
-              Leadership &amp; studio delivery.
+              Work &amp; studio engineering.
             </h2>
 
             <div className="mt-8 space-y-6">
@@ -248,7 +245,7 @@ export default function HomePage() {
                       <time className="font-mono text-[11px] text-muted">{cert.issued}</time>
                     </div>
                     <p className="mt-1.5 text-xs leading-relaxed text-muted">
-                      {cert.issuer} — Conducted by <strong className="text-ink">{cert.conductedBy}</strong> ({cert.duration}).
+                      {cert.issuer}, conducted by <strong className="text-ink">{cert.conductedBy}</strong> ({cert.duration}).
                     </p>
                     <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-line pt-3 font-mono text-[11px]">
                       <span className="text-muted">ID: {cert.credentialId}</span>
@@ -279,7 +276,7 @@ export default function HomePage() {
           id="skills-heading"
           className="mt-2 font-serif text-3xl font-normal tracking-tight text-ink sm:text-4xl"
         >
-          Tools I ship with in production.
+          Core stack &amp; tools.
         </h2>
 
         <div className="mt-8 divide-y divide-line border-y border-line">

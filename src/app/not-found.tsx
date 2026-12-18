@@ -5,7 +5,7 @@ export default function NotFound() {
   return (
     <section className="py-24 text-center">
       <p className="font-mono text-xs uppercase tracking-[0.16em] text-accent">404 · NOT FOUND</p>
-      <h1 className="mt-3 font-serif text-4xl text-ink">Page not in this monograph.</h1>
+      <h1 className="mt-3 font-serif text-4xl text-ink">Page not found.</h1>
       <p className="mt-3 text-sm text-muted">
         The requested route does not exist on avishek.ami.bd.
       </p>

@@ -77,7 +77,7 @@ export default function CvPage() {
             {PROFILE.name.toUpperCase()}
           </h2>
           <p className="mt-2 font-mono text-xs text-muted">
-            {PROFILE.location} | {PROFILE.phone} |{' '}
+            {PROFILE.location} |{' '}
             <a href={`mailto:${PROFILE.email}`} className="text-accent hover:underline">
               {PROFILE.email}
             </a>

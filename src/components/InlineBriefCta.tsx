@@ -7,7 +7,7 @@ import { MagneticWrap } from '@/components/TactilePrimitives';
 const QUICK_PROMPTS = [
   { label: 'API security & testing', prompt: 'How does Avishek engineer API security and automated testing?', mode: 'ask' as const },
   { label: 'Bangla NLP thesis', prompt: 'Summarize Avishek’s tri-lingual Bangla hate speech thesis.', mode: 'ask' as const },
-  { label: 'Check Full-Stack SWE fit', prompt: 'Full-Stack Software Engineer with React, Next.js, TypeScript, Node.js, Redis, PostgreSQL, and production testing.', mode: 'match' as const },
+  { label: 'Check Full-Stack SWE fit', prompt: 'Full-Stack Software Engineer with React, Next.js, TypeScript, Node.js, Redis, REST APIs, and automated testing.', mode: 'match' as const },
 ];
 
 export function InlineBriefCta() {
@@ -31,8 +31,8 @@ export function InlineBriefCta() {
               Evaluating me for a team? Ask about my work or check role alignment.
             </h2>
             <p className="mt-2.5 max-w-xl text-sm leading-relaxed text-muted">
-              A citation-backed AI search over my shipped projects, system architectures,
-              and research — strictly factual, accessible anywhere via{' '}
+              Search my shipped projects, system architectures, and research with direct links to
+              each source. Open anytime via{' '}
               <kbd className="border border-line bg-paper px-1.5 py-0.5 font-mono text-[11px] text-ink">
                 ⌘K
               </kbd>

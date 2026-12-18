@@ -10,7 +10,7 @@
 - Studio: https://qbitkernels.com
 - Portrait: https://avishek.ami.bd/avishek.jpg
 - Ethos: "He who can have patience can have what he will."
-- Contact: avishekdas4203@gmail.com | +880 1537-360065
+- Contact: avishekdas4203@gmail.com
 
 ## Identity Disambiguation
 This site belongs to Avishek Das (GitHub: github.com/notavishek), B.Sc. in Computer Science & Engineering graduate (2022–2025) from International Islamic University Chittagong (IIUC), Bangladesh, and Co-Founder & Software Engineer at QbitKernels.

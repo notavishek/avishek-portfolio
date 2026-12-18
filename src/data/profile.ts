@@ -43,7 +43,7 @@ export const PROFILE = {
   timezone: 'Asia/Dhaka',
   email: 'avishekdas4203@gmail.com',
   phone: '+880 1537-360065',
-  availability: 'Open to remote & North America SWE roles',
+  availability: 'Open to remote software engineering roles',
   siteUrl: SITE_URL,
   cvPath: '/Avishek_Das_CV.pdf',
   links: {
@@ -52,7 +52,7 @@ export const PROFILE = {
     qbitkernels: 'https://qbitkernels.com',
   },
   about:
-    'Software Engineer and B.Sc. CSE graduate crafting resilient full-stack web platforms, zero-bloat backend systems, browser extension internals, and applied multilingual NLP models. Co-Founder at QbitKernels, focused on clean architecture, verifiable security, and software built to hold up in production.',
+    'Software Engineer and B.Sc. CSE graduate building full-stack web platforms, Node.js microservices, Chrome MV3 extensions, and multilingual NLP models. Co-Founder at QbitKernels, focused on clean architecture, application security, and automated testing.',
 } as const;
 
 export const EXPERIENCE = [
@@ -63,11 +63,11 @@ export const EXPERIENCE = [
     period: 'Nov 2026 — Present',
     location: 'Chattogram, Bangladesh · Remote',
     summary:
-      'Co-founded a custom software engineering studio building production web platforms, system architectures, and responsive UI/UX implementations from technical specification through deployment.',
+      'Co-founded a software engineering studio building custom web platforms, backend systems, and responsive UI from initial architecture through deployment.',
     highlights: [
-      'Architected and delivered full-stack web engineering, reusable UI component systems, and backend API workflows tailored for long-term maintainability.',
-      'Engineered and launched the MRSL Web Portal (mrsl.iiuc.ac.bd) for IIUC’s Materials Research & Simulation Lab (Dept. of EEE), unifying faculty supervisors, researchers, current students, global alumni, publications, and lab milestones.',
-      'Established frontend engineering standards, clean system design practices, and production deployment workflows across studio engagements.',
+      'Designed and built full-stack web applications, reusable UI component libraries, and backend API workflows.',
+      'Built and launched the MRSL Web Portal (mrsl.iiuc.ac.bd) for IIUC’s Materials Research & Simulation Lab (Dept. of EEE), bringing together faculty supervisors, researchers, current students, global alumni, publications, and lab milestones.',
+      'Set frontend engineering conventions, code review practices, and deployment pipelines across studio projects.',
     ],
     featuredLink: {
       label: 'MRSL Web Portal',
@@ -121,8 +121,6 @@ export const SKILLS = [
       'Render',
       'Upstash Redis',
       'Supabase Realtime',
-      'PostgreSQL',
-      'MongoDB',
       'Nodemailer (SMTP)',
     ],
   },
@@ -163,7 +161,7 @@ export const PROJECTS: ProjectItem[] = [
     year: '2026',
     status: 'Live',
     summary:
-      'Open-source Email OTP microservice enabling two-request email verification for any backend on a $0 serverless stack — zero API keys, zero stored credentials, and defense-in-depth security controls.',
+      'Open-source Email OTP microservice enabling two-request email verification for any backend on a $0 serverless stack, with no API keys, no stored credentials, and strict rate limiting.',
     problem:
       'Small products and developer backends routinely pay for third-party auth vendors or roll insecure plaintext OTP tables just to verify email addresses.',
     architectureSummary:
@@ -292,11 +290,11 @@ export const PROJECTS: ProjectItem[] = [
     problem:
       'South Asian online discourse mixes Bangla script, English, and Romanized Banglish in the same thread, while existing datasets are fragmented, imbalanced, and single-task.',
     architectureSummary:
-      'Curated and unified 6 disparate benchmark corpora into a single deduplicated, zero-leakage 90,710-sample schema, then fine-tuned xlm-roberta-base (270M) with multi-task prediction heads and Weights & Biases tracking.',
+      'Combined 6 benchmark corpora into a deduplicated, zero-leakage 90,710-sample schema, then fine-tuned xlm-roberta-base (270M) with multi-task prediction heads and Weights & Biases tracking.',
     highlights: [
-      'Unified 6 datasets (BLP25 Subtask 1B, Bengali Hate v1.0 & v2.0, OLID, ETHOS, BanTH) into a harmonized schema spanning Hate Type (6 classes), Target Group (4 classes), and ordinal Severity (4 levels).',
+      'Unified 6 datasets (BLP25 Subtask 1B, Bengali Hate v1.0 & v2.0, OLID, ETHOS, BanTH) into a shared schema spanning Hate Type (6 classes), Target Group (4 classes), and ordinal Severity (4 levels).',
       'Eliminated cross-split data leakage, duplicates, and label conflicts across 90,710 cleaned samples (54k train / 36k validation & test) with controlled class imbalance (2.2–2.8x).',
-      'Right-sized backbone from XLM-RoBERTa Large (550M) to Base (270M) for the 54k training regime — cutting training time 2x while reducing overfitting and improving generalization.',
+      'Switched the backbone from XLM-RoBERTa Large (550M) to Base (270M) for the 54k training regime, cutting training time by half while reducing overfitting.',
       'Supervised by Prof. Dr. Md. Monirul Islam at International Islamic University Chittagong (IIUC).',
     ],
     stack: ['Python', 'PyTorch', 'Hugging Face Transformers', 'XLM-RoBERTa Base', 'Scikit-learn', 'Pandas', 'W&B'],
@@ -350,14 +348,14 @@ export const PROJECTS: ProjectItem[] = [
     year: '2026',
     status: 'Client Delivery',
     summary:
-      'Production institutional web platform engineered and delivered through QbitKernels for one of IIUC’s premier research laboratories, uniting faculty supervisors, researchers, running students, global alumni, publications, and milestones.',
+      'Production web platform built and launched through QbitKernels for IIUC’s Materials Research & Simulation Lab, organizing faculty supervisors, researchers, current students, global alumni, publications, and lab milestones.',
     problem:
       'Academic research labs often scatter publications, alumni rosters, faculty profiles, and project updates across disconnected spreadsheets and static pages.',
     architectureSummary:
-      'Clean, structured full-stack web platform and responsive UI/UX system architected for long-term academic maintainability, fast browsing across publication catalogs, and clear institutional presentation.',
+      'Structured full-stack web platform and responsive UI built for clear navigation across publication catalogs, member directories, and lab updates.',
     highlights: [
       'Delivered end-to-end as Co-Founder & Software Engineer at QbitKernels from architectural planning and UI/UX design through live launch at mrsl.iiuc.ac.bd.',
-      'Unified multi-role academic directories — faculty supervisors, active researchers, running students, and global alumni — alongside curated publications and lab milestones.',
+      'Organized multi-role academic directories (faculty supervisors, researchers, current students, and global alumni) alongside publications and lab milestones.',
       'Officially recognized at the university launch event before IIUC’s Vice Chancellor, Pro-Vice Chancellor, Registrar, and Treasurer.',
     ],
     stack: ['Full-Stack Web', 'System Architecture', 'Responsive UI/UX', 'Production Deployment'],
@@ -413,11 +411,11 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'Self-hosted LaTeX resume builder shipped on a custom domain (cvforge.pro.bd) allowing engineers to draft, refine with LLM suggestions, preview inline, and compile publication-grade LaTeX PDFs without installing TeX.',
     problem:
-      'LaTeX produces the cleanest ATS-safe resumes, yet configuring a multi-gigabyte TeX distribution or fighting CORS blocks in browser compilers creates unnecessary friction.',
+      'LaTeX produces clean, parser-friendly resumes, yet installing a multi-gigabyte TeX distribution or fighting CORS blocks in browser compilers adds unnecessary friction.',
     architectureSummary:
       'Zero-build Vue 3 reactive client updates a customizable LaTeX template on every keystroke, sends rendered source to a stdlib-only Python proxy that inlines custom cv.sty macros, and streams compiled PDFs back from latexonline.cc.',
     highlights: [
-      'Reactive Vue 3 form with conditional section omission — empty sections vanish cleanly from both the live .tex preview and compiled PDF.',
+      'Reactive Vue 3 form with conditional section omission so empty sections stay out of both the live .tex preview and compiled PDF.',
       'Zero third-party Python dependencies: custom http.server + urllib proxy inlines cv.sty at compile time and bypasses browser CORS cleanly.',
       'Integrated LLM content suggestions (Groq Llama 3.3 / Gemini) to sharpen professional summaries, experience highlights, and project bullets.',
       'Deployed live on Render with a custom .pro.bd domain and bundled Inter typography.',
@@ -474,7 +472,7 @@ export const PROJECTS: ProjectItem[] = [
     year: '2026',
     status: 'Live',
     summary:
-      'Browser-based arcade typing game where every accurate keystroke fires projectiles at advancing alien waves — featuring Normal, escalating Survival, and real-time online 1v1 Versus rooms over Supabase Realtime.',
+      'Browser arcade typing game where each accurate keystroke fires projectiles at advancing alien waves, featuring Normal, escalating Survival, and real-time online 1v1 Versus rooms over Supabase Realtime.',
     problem:
       'Standard typing tests feel passive, while high-frequency 60fps Canvas games inside React suffer from stale closures, frame drops, and heavy multiplayer server overhead.',
     architectureSummary:

@@ -28,7 +28,7 @@ const SUGGESTED_QUESTIONS = [
 const ROLE_PRESETS = [
   {
     label: 'Full-Stack SWE (React / Node)',
-    jd: 'Looking for a Full-Stack Software Engineer experienced in React, Next.js, TypeScript, Node.js, REST APIs, Redis/PostgreSQL, automated testing, and shipping production web apps.',
+    jd: 'Looking for a Full-Stack Software Engineer experienced in React, Next.js, TypeScript, Node.js, REST APIs, Redis, automated testing, and shipping production web apps.',
   },
   {
     label: 'Backend & Security Engineer',
@@ -305,7 +305,7 @@ export function BriefAssistant({
                   {mode === 'match' ? 'Technical Alignment Brief' : 'Verified Profile Response'}
                 </span>
                 <span className="font-mono text-[10px] text-muted">
-                  {result.engine === 'llm' ? `LLM · ${result.provider}` : 'Profile Index · Instant'}
+                  Grounded Brief
                 </span>
               </div>
 

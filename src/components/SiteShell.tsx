@@ -95,7 +95,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
                 type="button"
                 onClick={() => openBrief({ mode: 'ask' })}
                 className="inline-flex h-8 items-center gap-2 border border-line bg-surface/60 px-2.5 font-mono text-[11px] text-ink transition-colors hover:border-ink"
-                aria-label="Open AI Engineering Brief command palette"
+                aria-label="Open Engineering Brief"
               >
                 <Command className="h-3 w-3 text-accent" />
                 <span className="hidden sm:inline">Ask Brief</span>
@@ -123,8 +123,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
             <div className="sm:col-span-6">
               <p className="font-serif text-xl text-ink">{PROFILE.name}</p>
               <p className="mt-1.5 max-w-md text-xs leading-relaxed text-muted">
-                {PROFILE.headline} · {PROFILE.location}. Engineered for clarity, speed, and clean search indexing at{' '}
-                <span className="font-mono text-ink">avishek.ami.bd</span>.
+                {PROFILE.headline} · {PROFILE.location}.
               </p>
               <p className="mt-3 font-mono text-[11px] text-accent">
                 &ldquo;{PROFILE.motto}&rdquo;
@@ -203,7 +202,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
 
           <div className="mt-8 flex flex-wrap items-center justify-between gap-2 border-t border-line pt-5 font-mono text-[11px] text-muted">
             <span>© {new Date().getFullYear()} {PROFILE.name}</span>
-            <span>BUILT WITH NEXT.JS · DEPLOYED ON VERCEL</span>
+            <span>CHATTOGRAM, BANGLADESH</span>
           </div>
         </div>
       </footer>

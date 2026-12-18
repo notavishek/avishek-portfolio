@@ -74,7 +74,7 @@ export default function OpenGraphImage() {
             </svg>
             <span>AVISHEK.AMI.BD</span>
           </div>
-          <span>MONOGRAPH · SOFTWARE ENGINEERING</span>
+          <span>PORTFOLIO · SOFTWARE ENGINEERING</span>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
