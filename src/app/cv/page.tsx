@@ -83,6 +83,10 @@ export default function CvPage() {
             </a>
           </p>
           <p className="mt-1 font-mono text-xs text-muted">
+            <a href={PROFILE.siteUrl} className="text-accent hover:underline">
+              avishek.ami.bd
+            </a>{' '}
+            |{' '}
             <a href={PROFILE.links.github} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
               github.com/{PROFILE.handle}
             </a>{' '}
@@ -105,17 +109,25 @@ export default function CvPage() {
           <p className="mt-2.5 text-sm leading-relaxed text-ink/90">{PROFILE.about}</p>
         </section>
 
-        {/* Skills */}
+        {/* Education */}
         <section className="mt-7">
           <h3 className="border-b border-line pb-1 font-mono text-xs font-medium uppercase tracking-[0.14em] text-accent">
-            Technical Skills
+            Education
           </h3>
-          <div className="mt-3 space-y-1.5 text-sm">
-            {SKILLS.map((s) => (
-              <p key={s.group} className="leading-relaxed text-ink/90">
-                <strong className="font-semibold text-ink">{s.group}:</strong> {s.items.join(', ')}
-              </p>
-            ))}
+          <div className="mt-3">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <span className="font-semibold text-ink">{EDUCATION.institution}</span>
+              <span className="font-mono text-xs text-muted">{EDUCATION.period}</span>
+            </div>
+            <div className="flex flex-wrap items-baseline justify-between gap-2 text-xs italic text-muted">
+              <span>{EDUCATION.degree}</span>
+              <span>{EDUCATION.location}</span>
+            </div>
+            <ul className="mt-2 list-disc pl-5 text-sm leading-relaxed text-ink/90">
+              <li>
+                <strong>Undergraduate Thesis — {EDUCATION.thesisTitle}:</strong> {EDUCATION.thesisSummary}
+              </li>
+            </ul>
           </div>
         </section>
 
@@ -183,25 +195,17 @@ export default function CvPage() {
           </div>
         </section>
 
-        {/* Education */}
+        {/* Skills */}
         <section className="mt-7">
           <h3 className="border-b border-line pb-1 font-mono text-xs font-medium uppercase tracking-[0.14em] text-accent">
-            Education
+            Technical Skills
           </h3>
-          <div className="mt-3">
-            <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <span className="font-semibold text-ink">{EDUCATION.institution}</span>
-              <span className="font-mono text-xs text-muted">{EDUCATION.period}</span>
-            </div>
-            <div className="flex flex-wrap items-baseline justify-between gap-2 text-xs italic text-muted">
-              <span>{EDUCATION.degree}</span>
-              <span>{EDUCATION.location}</span>
-            </div>
-            <ul className="mt-2 list-disc pl-5 text-sm leading-relaxed text-ink/90">
-              <li>
-                <strong>Undergraduate Thesis — {EDUCATION.thesisTitle}:</strong> {EDUCATION.thesisSummary}
-              </li>
-            </ul>
+          <div className="mt-3 space-y-1.5 text-sm">
+            {SKILLS.map((s) => (
+              <p key={s.group} className="leading-relaxed text-ink/90">
+                <strong className="font-semibold text-ink">{s.group}:</strong> {s.items.join(', ')}
+              </p>
+            ))}
           </div>
         </section>
 
