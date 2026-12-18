@@ -1,0 +1,535 @@
+export const SITE_URL = 'https://avishek.ami.bd';
+
+export interface ArchNode {
+  id: string;
+  label: string;
+  sublabel: string;
+  detail: string;
+  layer: 'client' | 'edge' | 'core' | 'store';
+}
+
+export interface ProjectItem {
+  slug: string;
+  index: string;
+  title: string;
+  tagline: string;
+  category: string;
+  year: string;
+  status: 'Live' | 'Open Source' | 'Research' | 'Client Delivery';
+  summary: string;
+  problem: string;
+  architectureSummary: string;
+  highlights: string[];
+  stack: string[];
+  metrics: { label: string; value: string }[];
+  archNodes: ArchNode[];
+  links: {
+    live?: string;
+    github?: string;
+  };
+  seoKeywords: string[];
+}
+
+export const PROFILE = {
+  name: 'Avishek Das',
+  firstName: 'Avishek',
+  lastName: 'Das',
+  handle: 'notavishek',
+  role: 'Software Engineer',
+  headline: 'Co-Founder & Software Engineer at QbitKernels',
+  motto: 'He who can have patience can have what he will.',
+  photoPath: '/avishek.jpg',
+  location: 'Chattogram, Bangladesh',
+  timezone: 'Asia/Dhaka',
+  email: 'avishekdas4203@gmail.com',
+  phone: '+880 1537-360065',
+  availability: 'Open to remote & North America SWE roles',
+  siteUrl: SITE_URL,
+  cvPath: '/Avishek_Das_CV.pdf',
+  links: {
+    github: 'https://github.com/notavishek',
+    linkedin: 'https://www.linkedin.com/in/avishek-das-234247277/',
+    qbitkernels: 'https://qbitkernels.com',
+  },
+  about:
+    'Software Engineer and B.Sc. CSE graduate crafting resilient full-stack web platforms, zero-bloat backend systems, browser extension internals, and applied multilingual NLP models. Co-Founder at QbitKernels, focused on clean architecture, verifiable security, and software built to hold up in production.',
+} as const;
+
+export const EXPERIENCE = [
+  {
+    role: 'Co-Founder & Software Engineer',
+    organization: 'QbitKernels',
+    orgUrl: 'https://qbitkernels.com',
+    period: 'Nov 2026 — Present',
+    location: 'Chattogram, Bangladesh · Remote',
+    summary:
+      'Co-founded a custom software engineering studio building production web platforms, system architectures, and responsive UI/UX implementations from technical specification through deployment.',
+    highlights: [
+      'Architected and delivered full-stack web engineering, reusable UI component systems, and backend API workflows tailored for long-term maintainability.',
+      'Engineered and launched the MRSL Web Portal (mrsl.iiuc.ac.bd) for IIUC’s Materials Research & Simulation Lab (Dept. of EEE), unifying faculty supervisors, researchers, current students, global alumni, publications, and lab milestones.',
+      'Established frontend engineering standards, clean system design practices, and production deployment workflows across studio engagements.',
+    ],
+    featuredLink: {
+      label: 'MRSL Web Portal',
+      url: 'https://mrsl.iiuc.ac.bd',
+    },
+  },
+] as const;
+
+export const EDUCATION = {
+  institution: 'International Islamic University Chittagong (IIUC)',
+  shortName: 'IIUC',
+  degree: 'B.Sc. in Computer Science & Engineering',
+  period: '2022 — 2025',
+  location: 'Chattogram, Bangladesh',
+  thesisTitle: 'Multi-task Fusion Framework for Tri-lingual Bangla Hate Speech Detection',
+  thesisSupervisor: 'Prof. Dr. Md. Monirul Islam',
+  thesisRepo: 'https://github.com/notavishek/thesis',
+  thesisSummary:
+    'Fine-tuned xlm-roberta-base (270M parameters) in PyTorch & Hugging Face Transformers for joint Hate Type, Target Group, and Severity classification across Bangla, English, and Banglish on a curated, deduplicated, leak-free corpus of 90,710 samples unified from 6 benchmark datasets.',
+} as const;
+
+export const CERTIFICATIONS = [
+  {
+    title: 'Machine Learning with Python',
+    issuer: 'Enhancing Digital Government & Economy (EDGE), Bangladesh Computer Council (ICT Division)',
+    conductedBy: 'IICT, CUET',
+    issued: 'June 2026',
+    duration: '80-hour intensive program',
+    credentialId: 'EDGE-DSTS-119-11821-00004',
+    verifyUrl:
+      'https://training.edge.gov.bd/storage/certificate/student-training/certificate_6a3a10cfab59d6.42639660.pdf',
+  },
+] as const;
+
+export const SKILLS = [
+  {
+    group: 'Languages',
+    items: ['JavaScript (ES6+)', 'TypeScript', 'Python', 'C', 'C++', 'C#', 'SQL', 'HTML5', 'CSS3', 'LaTeX'],
+  },
+  {
+    group: 'Frontend & Interactive',
+    items: ['React', 'Next.js', 'Vue 3', 'Vite', 'Tailwind CSS', 'HTML5 Canvas API', 'Web Audio API', 'Recharts'],
+  },
+  {
+    group: 'Backend, Data & Cloud',
+    items: [
+      'Node.js',
+      'Express 5',
+      'REST APIs',
+      'Vercel Serverless',
+      'Render',
+      'Upstash Redis',
+      'Supabase Realtime',
+      'PostgreSQL',
+      'MongoDB',
+      'Nodemailer (SMTP)',
+    ],
+  },
+  {
+    group: 'AI, ML & NLP',
+    items: [
+      'PyTorch',
+      'Hugging Face Transformers',
+      'XLM-RoBERTa',
+      'Scikit-learn',
+      'Pandas',
+      'NumPy',
+      'OpenCV',
+      'Groq Llama 3.3',
+      'Gemini API',
+    ],
+  },
+  {
+    group: 'Systems & Security',
+    items: [
+      'Chrome Extensions (MV3)',
+      'SSE Stream Interception',
+      'HMAC-SHA256 & Timing-Safe Auth',
+      'Rate Limiting & CSP',
+      'Automated Testing (node:test)',
+      'Git & System Architecture',
+    ],
+  },
+] as const;
+
+export const PROJECTS: ProjectItem[] = [
+  {
+    slug: 'free-otp-service',
+    index: '01',
+    title: 'Free OTP Service',
+    tagline: 'Stateless, zero-database Email OTP verification microservice with cryptographic hashing and a live setup UI.',
+    category: 'Backend · Security · Serverless',
+    year: '2026',
+    status: 'Live',
+    summary:
+      'Open-source Email OTP microservice enabling two-request email verification for any backend on a $0 serverless stack — zero API keys, zero stored credentials, and defense-in-depth security controls.',
+    problem:
+      'Small products and developer backends routinely pay for third-party auth vendors or roll insecure plaintext OTP tables just to verify email addresses.',
+    architectureSummary:
+      'Stateless Express 5 serverless API on Vercel paired with Upstash Redis REST (5-minute TTL) for hashed single-use codes, an on-demand Nodemailer STARTTLS transport over port 587, and a zero-backend-storage browser setup UI generating snippets in 4 languages.',
+    highlights: [
+      'Generates 6-digit OTPs via crypto.randomInt and persists only HMAC-SHA256 digests compared with crypto.timingSafeEqual.',
+      'Enforces single-use deletion, 5-minute TTL, 5-attempt invalidation, 15-failure 24-hour lockouts, and dual-layer per-recipient (Redis) + per-IP rate limiting.',
+      'Zero credential persistence: caller Gmail SMTP credentials live strictly for a single /otp/send call and are never logged or stored.',
+      'Verified by 25 automated tests on Node’s native node:test runner using mock SMTP transports, a mock Upstash REST server, and deterministic clocks.',
+    ],
+    stack: ['Node.js 20+', 'Express 5', 'Upstash Redis REST', 'Nodemailer', 'Vercel Serverless', 'node:test'],
+    metrics: [
+      { label: 'Automated Tests', value: '25 passing' },
+      { label: 'OTP Expiry', value: '5 min TTL' },
+      { label: 'Infra Cost', value: '$0 / serverless' },
+      { label: 'Stored Creds', value: '0 bytes' },
+    ],
+    archNodes: [
+      {
+        id: 'caller',
+        label: 'Client Backend',
+        sublabel: 'POST /otp/send & /verify',
+        detail: 'Sends recipient email, ephemeral Gmail App Password, and optional custom wording over HTTPS.',
+        layer: 'client',
+      },
+      {
+        id: 'api',
+        label: 'Vercel Express 5 API',
+        sublabel: 'CSP · Validation · Rate Limit',
+        detail: 'Strips header-injection chars, validates formats, enforces per-IP and per-recipient limits, and generates crypto.randomInt codes.',
+        layer: 'edge',
+      },
+      {
+        id: 'redis',
+        label: 'Upstash Redis REST',
+        sublabel: 'HMAC-SHA256 · 5m PX TTL',
+        detail: 'Stores keyed HMAC digests and lockout counters via native fetch() with automatic 5-minute expiry and single-use deletion.',
+        layer: 'store',
+      },
+      {
+        id: 'smtp',
+        label: 'Gmail STARTTLS',
+        sublabel: 'Port 587 · Ephemeral Pool',
+        detail: 'Opens an on-demand Nodemailer transport, dispatches HTML-escaped + plaintext email, and closes immediately with zero credential retention.',
+        layer: 'core',
+      },
+    ],
+    links: {
+      live: 'https://otp-service-dun.vercel.app',
+      github: 'https://github.com/notavishek/OTP-service',
+    },
+    seoKeywords: ['Free OTP Service', 'Node.js OTP API', 'Express 5 microservice', 'Upstash Redis', 'Avishek Das'],
+  },
+  {
+    slug: 'claude-continuity-bridge',
+    index: '02',
+    title: 'Claude Continuity Bridge',
+    tagline: 'Zero-dependency local Node.js server + Manifest V3 Chrome/Brave Side Panel extension for cross-profile AI memory.',
+    category: 'Systems · Browser Internals',
+    year: '2026',
+    status: 'Open Source',
+    summary:
+      'Local-first memory bridge that captures live claude.ai turns via MAIN-world SSE stream interception into atomic JSON threads and restores context across isolated browser profiles with live git diff injection.',
+    problem:
+      'Web AI chat histories are siloed per account and browser profile; switching profiles or resetting long sessions forces brittle copy-pasting and loses local repository state.',
+    architectureSummary:
+      'A zero-dependency loopback HTTP API (127.0.0.1:47800) communicates exclusively with an MV3 Service Worker over constant-time X-Bridge-Token auth, while a MAIN-world fetch wrapper clones SSE streams without disturbing the host page.',
+    highlights: [
+      'Clones fetch/SSE completion streams in the MAIN world, parsing Anthropic content_block_delta chunks while skipping internal thinking deltas and deduplicating by message ID.',
+      'Persists threads with atomic disk writes, timestamped archives, pinning, and full-text search across titles, summaries, and messages.',
+      'Embeds live git status and git diff from a local workspace via execFile("git") and injects thread-handoff.md directly onto the composer using DataTransfer.',
+      'Hardened loopback boundary: binds strictly to 127.0.0.1, rejects non-extension Origin headers (403), prevents path traversal, and ships with a native node:test suite.',
+    ],
+    stack: ['Node.js (Zero Deps)', 'Chrome Extension MV3', 'Side Panel API', 'SSE / Fetch API', 'Git CLI', 'node:test'],
+    metrics: [
+      { label: 'NPM Runtime Deps', value: '0' },
+      { label: 'Bind Scope', value: '127.0.0.1 only' },
+      { label: 'Auth', value: 'Constant-time' },
+      { label: 'Storage', value: 'Atomic JSON' },
+    ],
+    archNodes: [
+      {
+        id: 'interceptor',
+        label: 'MAIN-World Interceptor',
+        sublabel: 'Cloned fetch / SSE',
+        detail: 'Intercepts completion streams without altering UI rendering, extracts text deltas, and relays verified payloads via window.postMessage.',
+        layer: 'client',
+      },
+      {
+        id: 'extension',
+        label: 'MV3 Service Worker',
+        sublabel: 'Side Panel + Content Relay',
+        detail: 'Coordinates docked Side Panel UI, authenticates to localhost with X-Bridge-Token, and injects handoff files via DataTransfer.',
+        layer: 'edge',
+      },
+      {
+        id: 'loopback',
+        label: 'Loopback HTTP API',
+        sublabel: '127.0.0.1:47800 · Zero Deps',
+        detail: 'Built solely on node:http, node:fs, node:crypto, and node:child_process. Enforces strict extension Origin checks and path-traversal protection.',
+        layer: 'core',
+      },
+      {
+        id: 'disk-git',
+        label: 'Atomic Disk + Local Git',
+        sublabel: 'JSON Threads + git diff',
+        detail: 'Writes threads and archives atomically to disk and optionally embeds live git status and diff snapshots into one-click Markdown handoffs.',
+        layer: 'store',
+      },
+    ],
+    links: {
+      github: 'https://github.com/notavishek/claude-continuity-bridge',
+    },
+    seoKeywords: ['Claude Continuity Bridge', 'Chrome Extension Manifest V3', 'SSE interceptor', 'Zero dependency Node.js', 'Avishek Das'],
+  },
+  {
+    slug: 'bangla-hate-speech-thesis',
+    index: '03',
+    title: 'Tri-lingual Multi-task Hate Speech Detection',
+    tagline: 'Undergraduate CSE thesis fine-tuning XLM-RoBERTa (270M) across 90,710 Bangla, English, and Banglish samples.',
+    category: 'Applied AI · NLP Research',
+    year: '2025',
+    status: 'Research',
+    summary:
+      'Multi-task Transformer fusion framework jointly classifying Hate Type, Target Group, and Severity across native Bangla, English, and Romanized Banglish social media text.',
+    problem:
+      'South Asian online discourse mixes Bangla script, English, and Romanized Banglish in the same thread, while existing datasets are fragmented, imbalanced, and single-task.',
+    architectureSummary:
+      'Curated and unified 6 disparate benchmark corpora into a single deduplicated, zero-leakage 90,710-sample schema, then fine-tuned xlm-roberta-base (270M) with multi-task prediction heads and Weights & Biases tracking.',
+    highlights: [
+      'Unified 6 datasets (BLP25 Subtask 1B, Bengali Hate v1.0 & v2.0, OLID, ETHOS, BanTH) into a harmonized schema spanning Hate Type (6 classes), Target Group (4 classes), and ordinal Severity (4 levels).',
+      'Eliminated cross-split data leakage, duplicates, and label conflicts across 90,710 cleaned samples (54k train / 36k validation & test) with controlled class imbalance (2.2–2.8x).',
+      'Right-sized backbone from XLM-RoBERTa Large (550M) to Base (270M) for the 54k training regime — cutting training time 2x while reducing overfitting and improving generalization.',
+      'Supervised by Prof. Dr. Md. Monirul Islam at International Islamic University Chittagong (IIUC).',
+    ],
+    stack: ['Python', 'PyTorch', 'Hugging Face Transformers', 'XLM-RoBERTa Base', 'Scikit-learn', 'Pandas', 'W&B'],
+    metrics: [
+      { label: 'Unified Corpus', value: '90,710 rows' },
+      { label: 'Source Datasets', value: '6 merged' },
+      { label: 'Backbone', value: '270M params' },
+      { label: 'Data Leakage', value: '0 duplicates' },
+    ],
+    archNodes: [
+      {
+        id: 'corpora',
+        label: '6 Source Corpora',
+        sublabel: 'Bangla · English · Banglish',
+        detail: 'Ingests BLP25 1B, Bengali Hate v1/v2, OLID, ETHOS, and BanTH across native script and Romanized text.',
+        layer: 'client',
+      },
+      {
+        id: 'unify',
+        label: 'Schema Unification',
+        sublabel: '90,710 Clean Samples',
+        detail: 'Strips artifacts, resolves label conflicts, removes exact/near duplicates, and builds stratified zero-leakage splits.',
+        layer: 'edge',
+      },
+      {
+        id: 'xlmr',
+        label: 'XLM-RoBERTa Base',
+        sublabel: '270M · Dropout 0.2',
+        detail: 'Shared cross-lingual Transformer encoder fine-tuned on GPU with checkpointing and W&B telemetry.',
+        layer: 'core',
+      },
+      {
+        id: 'heads',
+        label: 'Multi-task Heads',
+        sublabel: 'Type · Target · Severity',
+        detail: 'Jointly outputs Hate Type category, Target Group classification, and ordinal Severity level from one inference pass.',
+        layer: 'store',
+      },
+    ],
+    links: {
+      github: 'https://github.com/notavishek/thesis',
+    },
+    seoKeywords: ['Bangla Hate Speech Detection', 'XLM-RoBERTa multi-task', 'Banglish NLP thesis', 'IIUC CSE', 'Avishek Das'],
+  },
+  {
+    slug: 'mrsl-web-portal',
+    index: '04',
+    title: 'MRSL Web Portal — IIUC',
+    tagline: 'Centralized institutional research portal for the Materials Research & Simulation Lab (Dept. of EEE, IIUC).',
+    category: 'Production Delivery · QbitKernels',
+    year: '2026',
+    status: 'Client Delivery',
+    summary:
+      'Production institutional web platform engineered and delivered through QbitKernels for one of IIUC’s premier research laboratories, uniting faculty supervisors, researchers, running students, global alumni, publications, and milestones.',
+    problem:
+      'Academic research labs often scatter publications, alumni rosters, faculty profiles, and project updates across disconnected spreadsheets and static pages.',
+    architectureSummary:
+      'Clean, structured full-stack web platform and responsive UI/UX system architected for long-term academic maintainability, fast browsing across publication catalogs, and clear institutional presentation.',
+    highlights: [
+      'Delivered end-to-end as Co-Founder & Software Engineer at QbitKernels from architectural planning and UI/UX design through live launch at mrsl.iiuc.ac.bd.',
+      'Unified multi-role academic directories — faculty supervisors, active researchers, running students, and global alumni — alongside curated publications and lab milestones.',
+      'Officially recognized at the university launch event before IIUC’s Vice Chancellor, Pro-Vice Chancellor, Registrar, and Treasurer.',
+    ],
+    stack: ['Full-Stack Web', 'System Architecture', 'Responsive UI/UX', 'Production Deployment'],
+    metrics: [
+      { label: 'Institution', value: 'IIUC (Dept. EEE)' },
+      { label: 'Delivery', value: 'QbitKernels' },
+      { label: 'Status', value: 'Live in Production' },
+      { label: 'Domain', value: 'mrsl.iiuc.ac.bd' },
+    ],
+    archNodes: [
+      {
+        id: 'directory',
+        label: 'Academic Directory',
+        sublabel: 'Faculty · Students · Alumni',
+        detail: 'Structured profiles connecting supervisors, active lab researchers, and global alumni cohorts.',
+        layer: 'client',
+      },
+      {
+        id: 'publications',
+        label: 'Research & Milestones',
+        sublabel: 'Publications Index',
+        detail: 'Organizes laboratory research outputs, institutional achievements, and lab milestones for clear discovery.',
+        layer: 'edge',
+      },
+      {
+        id: 'ui',
+        label: 'Responsive UI System',
+        sublabel: 'Editorial Academic Design',
+        detail: 'Built for accessible, fast-loading navigation across desktop and mobile devices for faculty and prospective students.',
+        layer: 'core',
+      },
+      {
+        id: 'prod',
+        label: 'Institutional Hosting',
+        sublabel: 'mrsl.iiuc.ac.bd',
+        detail: 'Deployed to IIUC’s official subdomain with clean maintainability and handover support from QbitKernels.',
+        layer: 'store',
+      },
+    ],
+    links: {
+      live: 'https://mrsl.iiuc.ac.bd',
+    },
+    seoKeywords: ['MRSL Web Portal', 'mrsl.iiuc.ac.bd', 'QbitKernels', 'IIUC research portal', 'Avishek Das'],
+  },
+  {
+    slug: 'cv-forge',
+    index: '05',
+    title: 'CV Forge',
+    tagline: 'Browser-based LaTeX CV builder with real-time .tex synthesis, AI suggestions, and zero-dependency Python PDF proxy.',
+    category: 'Developer Tools · LaTeX · AI',
+    year: '2026',
+    status: 'Live',
+    summary:
+      'Self-hosted LaTeX resume builder shipped on a custom domain (cvforge.pro.bd) allowing engineers to draft, refine with LLM suggestions, preview inline, and compile publication-grade LaTeX PDFs without installing TeX.',
+    problem:
+      'LaTeX produces the cleanest ATS-safe resumes, yet configuring a multi-gigabyte TeX distribution or fighting CORS blocks in browser compilers creates unnecessary friction.',
+    architectureSummary:
+      'Zero-build Vue 3 reactive client updates a customizable LaTeX template on every keystroke, sends rendered source to a stdlib-only Python proxy that inlines custom cv.sty macros, and streams compiled PDFs back from latexonline.cc.',
+    highlights: [
+      'Reactive Vue 3 form with conditional section omission — empty sections vanish cleanly from both the live .tex preview and compiled PDF.',
+      'Zero third-party Python dependencies: custom http.server + urllib proxy inlines cv.sty at compile time and bypasses browser CORS cleanly.',
+      'Integrated LLM content suggestions (Groq Llama 3.3 / Gemini) to sharpen professional summaries, experience highlights, and project bullets.',
+      'Deployed live on Render with a custom .pro.bd domain and bundled Inter typography.',
+    ],
+    stack: ['Vue 3', 'Python 3 (stdlib)', 'LaTeX', 'Groq Llama 3.3', 'Gemini API', 'Render'],
+    metrics: [
+      { label: 'Python Deps', value: '0 (stdlib only)' },
+      { label: 'CV Sections', value: '6 dynamic' },
+      { label: 'Domain', value: 'cvforge.pro.bd' },
+      { label: 'Build Step', value: 'Zero-build Vue 3' },
+    ],
+    archNodes: [
+      {
+        id: 'form',
+        label: 'Vue 3 Reactive Form',
+        sublabel: 'Live {{placeholder}} Engine',
+        detail: 'Updates LaTeX source on every keystroke and conditionally strips empty sections before compilation.',
+        layer: 'client',
+      },
+      {
+        id: 'llm',
+        label: 'AI Suggestion Assist',
+        sublabel: 'Groq Llama 3.3 / Gemini',
+        detail: 'Generates concise, role-aligned bullet improvements and summary drafts directly within form fields.',
+        layer: 'edge',
+      },
+      {
+        id: 'proxy',
+        label: 'Python Stdlib Proxy',
+        sublabel: 'http.server · cv.sty Inliner',
+        detail: 'Inlines custom LaTeX style definitions into the payload and forwards requests server-side to avoid CORS errors.',
+        layer: 'core',
+      },
+      {
+        id: 'latex',
+        label: 'LaTeX Online Compiler',
+        sublabel: 'PDF Binary Stream',
+        detail: 'Compiles the self-contained .tex document and streams application/pdf back to an inline preview iframe and one-click download.',
+        layer: 'store',
+      },
+    ],
+    links: {
+      live: 'https://www.cvforge.pro.bd/',
+      github: 'https://github.com/notavishek/CV-Forge',
+    },
+    seoKeywords: ['CV Forge', 'LaTeX CV Builder', 'Vue 3 Python', 'cvforge.pro.bd', 'Avishek Das'],
+  },
+  {
+    slug: 'typeshooter',
+    index: '06',
+    title: 'TypeShooter',
+    tagline: '60fps HTML5 Canvas typing space shooter with real-time 1v1 WebSocket multiplayer and procedural audio.',
+    category: 'Real-Time Web · Interactive Systems',
+    year: '2026',
+    status: 'Live',
+    summary:
+      'Browser-based arcade typing game where every accurate keystroke fires projectiles at advancing alien waves — featuring Normal, escalating Survival, and real-time online 1v1 Versus rooms over Supabase Realtime.',
+    problem:
+      'Standard typing tests feel passive, while high-frequency 60fps Canvas games inside React suffer from stale closures, frame drops, and heavy multiplayer server overhead.',
+    architectureSummary:
+      'Decoupled custom HTML5 Canvas loop synced with React 19 via a hybrid useRef + state pattern, procedural Web Audio API sound synthesis (zero audio file payloads), and serverless 6-letter room-code multiplayer on Supabase Realtime Broadcast.',
+    highlights: [
+      'Eliminated stale-closure bugs in high-frequency Canvas frame loops by pairing mutable refs with targeted React HUD state updates.',
+      'Built serverless 1v1 online Versus rooms (6-letter join codes, synchronized countdowns, live progress broadcasts) using Supabase Realtime WebSockets with zero database tables required.',
+      'Synthesized laser, impact, and explosion SFX procedurally via the Web Audio API and rendered post-game WPM-over-time analytics graphs directly on Canvas.',
+      'Curated 90 tiered paragraphs across 3 difficulty levels with persistent global leaderboard tracking and zero-config Vercel CI/CD.',
+    ],
+    stack: ['React 19', 'Vite', 'HTML5 Canvas API', 'Web Audio API', 'Supabase Realtime', 'Vercel'],
+    metrics: [
+      { label: 'Game Modes', value: '3 (incl. 1v1)' },
+      { label: 'Frame Target', value: '60 fps Canvas' },
+      { label: 'Audio Assets', value: '0 KB (Procedural)' },
+      { label: 'Paragraph Pool', value: '90 tiered' },
+    ],
+    archNodes: [
+      {
+        id: 'input',
+        label: 'Typing Engine Hook',
+        sublabel: 'useTypingEngine · useRef',
+        detail: 'Tracks keystrokes, accuracy, WPM samples, and pendingBullets without triggering stale closures inside requestAnimationFrame.',
+        layer: 'client',
+      },
+      {
+        id: 'canvas',
+        label: 'Canvas Game Engine',
+        sublabel: '60fps Loop · Homing AI',
+        detail: 'Drives procedural starfield, homing alien waves, auto-aimed projectile physics, and particle explosions.',
+        layer: 'core',
+      },
+      {
+        id: 'audio',
+        label: 'Web Audio Synthesizer',
+        sublabel: 'Procedural SFX',
+        detail: 'Generates firing, hit, and explosion tones in real time using oscillator nodes with zero network asset latency.',
+        layer: 'edge',
+      },
+      {
+        id: 'realtime',
+        label: 'Supabase Realtime',
+        sublabel: 'WebSocket Broadcast',
+        detail: 'Synchronizes 6-letter multiplayer room handshakes, countdown ticks, and live race completion bars across players globally.',
+        layer: 'store',
+      },
+    ],
+    links: {
+      live: 'https://type-shooter.vercel.app',
+      github: 'https://github.com/notavishek/TypeShooter',
+    },
+    seoKeywords: ['TypeShooter', 'React HTML5 Canvas game', 'Supabase Realtime multiplayer', 'Web Audio API', 'Avishek Das'],
+  },
+];
+
+export function getProjectBySlug(slug: string): ProjectItem | undefined {
+  return PROJECTS.find((p) => p.slug === slug);
+}

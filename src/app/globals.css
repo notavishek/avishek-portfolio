@@ -1,0 +1,157 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg-paper-rgb: 246 245 240;
+  --bg-surface-rgb: 238 236 228;
+  --text-ink-rgb: 19 19 17;
+  --text-muted-rgb: 92 90 82;
+  --border-line-rgb: 216 212 200;
+  --accent-rgb: 27 63 114;
+
+  --bg-paper: #f6f5f0;
+  --bg-surface: #eeece4;
+  --text-ink: #131311;
+  --text-muted: #5c5a52;
+  --border-line: #d8d4c8;
+  --accent-color: #1b3f72;
+  --loupe-grid: rgba(27, 63, 114, 0.14);
+}
+
+.dark {
+  color-scheme: dark;
+  --bg-paper-rgb: 15 16 15;
+  --bg-surface-rgb: 23 24 22;
+  --text-ink-rgb: 241 239 231;
+  --text-muted-rgb: 154 151 140;
+  --border-line-rgb: 39 40 36;
+  --accent-rgb: 130 172 232;
+
+  --bg-paper: #0f100f;
+  --bg-surface: #171816;
+  --text-ink: #f1efe7;
+  --text-muted: #9a978c;
+  --border-line: #272824;
+  --accent-color: #82ace8;
+  --loupe-grid: rgba(130, 172, 232, 0.16);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-paper);
+    color: var(--text-ink);
+  }
+
+  body {
+    background-color: var(--bg-paper);
+    color: var(--text-ink);
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: var(--accent-color);
+    color: var(--bg-paper);
+  }
+}
+
+/* C: Optical Blueprint Grid Loupe & Corner Registration Brackets */
+.loupe-grid {
+  background-image:
+    linear-gradient(to right, var(--loupe-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--loupe-grid) 1px, transparent 1px);
+  background-size: 20px 20px;
+  -webkit-mask-image: radial-gradient(
+    160px circle at var(--lx, -240px) var(--ly, -240px),
+    black 0%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    160px circle at var(--lx, -240px) var(--ly, -240px),
+    black 0%,
+    transparent 100%
+  );
+}
+
+.reg-bracket {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-color: var(--accent-color);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease;
+}
+
+.loupe-host:hover .reg-bracket {
+  opacity: 1;
+}
+
+/* H: Folio Curtain Accordion + Drawing Cobalt Datum Line */
+.folio-curtain {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.36s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.folio-curtain[data-open='true'] {
+  grid-template-rows: 1fr;
+}
+
+.folio-datum {
+  width: 2px;
+  background-color: var(--accent-color);
+  transform-origin: top center;
+  transform: scaleY(0);
+  transition: transform 0.42s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.folio-curtain[data-open='true'] .folio-datum {
+  transform: scaleY(1);
+}
+
+/* I: Spotlight Index Sibling Dimming (gentle, restrained) */
+@media (hover: hover) {
+  .spotlight-index:hover .spotlight-row {
+    opacity: 0.46;
+  }
+  .spotlight-index .spotlight-row:hover,
+  .spotlight-index .spotlight-row[data-expanded='true'] {
+    opacity: 1;
+  }
+}
+
+.spotlight-row {
+  transition: opacity 0.24s ease, border-color 0.22s ease, padding-left 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* D: Magnetic subtle pull */
+.magnetic-wrap {
+  display: inline-flex;
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+/* P: Mechanical Vertical Odometer Drum */
+.odometer-drum {
+  transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .folio-curtain,
+  .folio-datum,
+  .odometer-drum,
+  .magnetic-wrap,
+  .spotlight-row {
+    transition: none !important;
+  }
+}
