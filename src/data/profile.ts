@@ -431,6 +431,20 @@ export const PROJECTS: ProjectItem[] = [
         layer: 'store',
       },
     ],
+    screenshots: [
+      {
+        src: '/projects/mrsl-hero.png',
+        label: 'Portal Homepage',
+        alt: 'MRSL Web Portal homepage for IIUC Materials Research and Simulation Lab showing live member metrics, alumni reach, and ISI/SCOPUS publication quartile breakdown',
+        caption: 'Live homepage at mrsl.iiuc.ac.bd featuring live lab member counts, alumni reach, ISI/SCOPUS publication quartile metrics, and news ticker.',
+      },
+      {
+        src: '/projects/mrsl-publications.png',
+        label: 'Publications Index',
+        alt: 'MRSL Web Portal searchable publications directory with year, research area, type filters, and SCOPUS Q1 journal badges',
+        caption: 'Searchable and filterable publications directory organized by year, research area, publication type, and journal indexing badges.',
+      },
+    ],
     links: {
       live: 'https://mrsl.iiuc.ac.bd',
     },
