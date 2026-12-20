@@ -8,6 +8,16 @@ export interface ArchNode {
   layer: 'client' | 'edge' | 'core' | 'store';
 }
 
+export interface ProjectScreenshot {
+  src: string;
+  label: string;
+  alt: string;
+  caption: string;
+  presentation?: 'wide' | 'panel';
+  width?: number;
+  height?: number;
+}
+
 export interface ProjectItem {
   slug: string;
   index: string;
@@ -23,6 +33,7 @@ export interface ProjectItem {
   stack: string[];
   metrics: { label: string; value: string }[];
   archNodes: ArchNode[];
+  screenshots?: ProjectScreenshot[];
   links: {
     live?: string;
     github?: string;
@@ -209,6 +220,20 @@ export const PROJECTS: ProjectItem[] = [
         layer: 'core',
       },
     ],
+    screenshots: [
+      {
+        src: '/projects/free-otp-setup.png',
+        label: 'Live Setup UI',
+        alt: 'Free OTP Service interactive setup UI and live 6-digit verification email preview',
+        caption: 'Browser setup workbench for configuring ephemeral Gmail SMTP credentials and customizing the live 6-digit OTP email preview.',
+      },
+      {
+        src: '/projects/free-otp-codegen.png',
+        label: 'Backend Snippets',
+        alt: 'Free OTP Service generated .env variables and tabbed Node.js, Python, cURL, and PowerShell client snippets',
+        caption: 'Auto-generated .env block and ready-to-copy client helpers for Node.js, Python, cURL, and PowerShell.',
+      },
+    ],
     links: {
       live: 'https://otp-service-dun.vercel.app',
       github: 'https://github.com/notavishek/OTP-service',
@@ -270,6 +295,17 @@ export const PROJECTS: ProjectItem[] = [
         sublabel: 'JSON Threads + git diff',
         detail: 'Writes threads and archives atomically to disk and optionally embeds live git status and diff snapshots into one-click Markdown handoffs.',
         layer: 'store',
+      },
+    ],
+    screenshots: [
+      {
+        src: '/projects/claude-bridge-panel.png',
+        label: 'Chrome Side Panel',
+        alt: 'Claude Continuity Bridge Chrome Manifest V3 Side Panel connected to 127.0.0.1 showing thread search, recording controls, context summary, Include git diff, and one-click handoff buttons',
+        caption: 'Docked Manifest V3 Side Panel connected to 127.0.0.1 showing thread search, live recording controls, optional git diff toggle, and one-click Resume / Markdown handoff actions.',
+        presentation: 'panel',
+        width: 417,
+        height: 565,
       },
     ],
     links: {
@@ -457,6 +493,14 @@ export const PROJECTS: ProjectItem[] = [
         layer: 'store',
       },
     ],
+    screenshots: [
+      {
+        src: '/projects/cv-forge-editor.png',
+        label: 'LaTeX Editor',
+        alt: 'CV Forge Vue 3 form editor with live LaTeX source preview, AI Suggest button, and PDF compiler controls',
+        caption: 'Reactive Vue 3 resume form paired with live LaTeX source rendering, AI content suggestions, compiler log, and one-click PDF export.',
+      },
+    ],
     links: {
       live: 'https://www.cvforge.pro.bd/',
       github: 'https://github.com/notavishek/CV-Forge',
@@ -518,6 +562,20 @@ export const PROJECTS: ProjectItem[] = [
         sublabel: 'WebSocket Broadcast',
         detail: 'Synchronizes 6-letter multiplayer room handshakes, countdown ticks, and live race completion bars across players globally.',
         layer: 'store',
+      },
+    ],
+    screenshots: [
+      {
+        src: '/projects/typeshooter-menu.png',
+        label: 'Game Lobby',
+        alt: 'TypeShooter landing menu with Normal Mode, Survival Mode, Versus Mode, and Leaderboard',
+        caption: 'Mode selection lobby offering Normal, Survival, real-time 1v1 Versus multiplayer rooms, and global leaderboard.',
+      },
+      {
+        src: '/projects/typeshooter-gameplay.png',
+        label: 'Canvas Engine',
+        alt: 'TypeShooter live 60fps HTML5 Canvas gameplay with spaceship, alien wave enemies, HUD stats, and typing prompt',
+        caption: '60fps HTML5 Canvas gameplay loop tracking WPM, accuracy, streak, and advancing alien waves in real time.',
       },
     ],
     links: {

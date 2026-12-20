@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
 import { getProjectBySlug, PROFILE, PROJECTS, SITE_URL } from '@/data/profile';
 import { buildProjectJsonLd } from '@/lib/seo';
 import { ArchitectureDiagram } from '@/components/ArchitectureDiagram';
+import { ProjectMediaGallery } from '@/components/ProjectMediaGallery';
 import { BlueprintLoupe, MagneticWrap } from '@/components/TactilePrimitives';
 
 export function generateStaticParams() {
@@ -140,6 +141,14 @@ export default async function ProjectCaseStudyPage({
             </div>
           ))}
         </section>
+
+        {/* Live Interface Screenshots (for deployed apps) */}
+        {project.screenshots && project.screenshots.length > 0 && (
+          <ProjectMediaGallery
+            screenshots={project.screenshots}
+            liveUrl={project.links.live}
+          />
+        )}
 
         {/* Interactive Architecture Diagram */}
         <section aria-labelledby="arch-heading" className="mt-10">

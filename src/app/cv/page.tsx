@@ -143,14 +143,58 @@ export default function CvPage() {
                 <span className="font-mono text-xs text-muted">{exp.period}</span>
               </div>
               <div className="flex flex-wrap items-baseline justify-between gap-2 text-xs italic text-muted">
-                <span>{exp.organization} ({exp.orgUrl.replace('https://', '')})</span>
+                <span>
+                  {exp.organization} (
+                  <a
+                    href={exp.orgUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="not-italic font-mono text-accent hover:underline"
+                  >
+                    {exp.orgUrl.replace('https://', '')}
+                  </a>
+                  )
+                </span>
                 <span>{exp.location}</span>
               </div>
               <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-ink/90">
                 {exp.highlights.map((h, i) => (
-                  <li key={i}>{h}</li>
+                  <li key={i}>
+                    {h.includes('mrsl.iiuc.ac.bd') ? (
+                      <>
+                        {h.split('mrsl.iiuc.ac.bd')[0]}
+                        <a
+                          href={exp.featuredLink.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-mono text-xs text-accent hover:underline"
+                        >
+                          mrsl.iiuc.ac.bd
+                        </a>
+                        {h.split('mrsl.iiuc.ac.bd')[1]}
+                      </>
+                    ) : (
+                      h
+                    )}
+                  </li>
                 ))}
               </ul>
+              <div className="mt-2.5 flex flex-wrap items-center gap-4 pl-5 font-mono text-xs text-accent">
+                <a
+                  href={exp.featuredLink.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-0.5 hover:underline"
+                >
+                  {exp.featuredLink.label} (Live) <ArrowUpRight className="h-3 w-3" />
+                </a>
+                <Link
+                  href="/projects/mrsl-web-portal"
+                  className="text-muted hover:text-ink hover:underline"
+                >
+                  Case Study →
+                </Link>
+              </div>
             </div>
           ))}
         </section>

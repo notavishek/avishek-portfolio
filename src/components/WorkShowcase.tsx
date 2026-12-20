@@ -119,7 +119,7 @@ export function WorkShowcase() {
       </div>
 
       {/* Sticky Work Hood: stays pinned beneath the h-14 masthead until #work ends */}
-      <div className="sticky top-14 z-30 -mx-2 border-y border-line bg-paper/95 px-2 py-3 backdrop-blur-sm sm:-mx-3 sm:px-3">
+      <div className="sticky top-14 z-30 border-y border-line bg-paper/95 px-4 py-3 backdrop-blur-sm sm:px-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
             <OdometerCounter activeIndex={activeOdoIdx} total={PROJECTS.length} />
@@ -169,10 +169,10 @@ export function WorkShowcase() {
               }}
               data-global-idx={globalIdx}
               data-expanded={isExpanded ? 'true' : 'false'}
-              className={`spotlight-row border-l-2 py-7 sm:py-9 ${
+              className={`spotlight-row border-l-2 px-4 py-7 sm:px-6 sm:py-9 ${
                 isExpanded
-                  ? 'border-l-accent pl-3 sm:pl-4'
-                  : 'border-l-transparent hover:border-l-accent hover:pl-3'
+                  ? 'border-l-accent bg-surface/25'
+                  : 'border-l-transparent hover:border-l-accent hover:bg-surface/25'
               }`}
             >
               <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
