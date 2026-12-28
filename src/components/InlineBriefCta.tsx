@@ -7,7 +7,7 @@ import { MagneticWrap } from '@/components/TactilePrimitives';
 const QUICK_PROMPTS = [
   { label: 'API security & testing', prompt: 'How does Avishek engineer API security and automated testing?', mode: 'ask' as const },
   { label: 'Bangla NLP thesis', prompt: 'Summarize Avishek’s tri-lingual Bangla hate speech thesis.', mode: 'ask' as const },
-  { label: 'Check Full-Stack SWE fit', prompt: 'Full-Stack Software Engineer with React, Next.js, TypeScript, Node.js, Redis, REST APIs, and automated testing.', mode: 'match' as const },
+  { label: 'Check Full-Stack SWE fit', prompt: 'Full-Stack Software Engineer with React, Next.js, TypeScript, Node.js, Redis, PostgreSQL, REST APIs, and automated testing.', mode: 'match' as const },
 ];
 
 export function InlineBriefCta() {

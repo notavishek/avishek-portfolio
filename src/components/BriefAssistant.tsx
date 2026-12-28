@@ -28,7 +28,7 @@ const SUGGESTED_QUESTIONS = [
 const ROLE_PRESETS = [
   {
     label: 'Full-Stack SWE (React / Node)',
-    jd: 'Looking for a Full-Stack Software Engineer experienced in React, Next.js, TypeScript, Node.js, REST APIs, Redis, automated testing, and shipping production web apps.',
+    jd: 'Looking for a Full-Stack Software Engineer experienced in React, Next.js, TypeScript, Node.js, REST APIs, Redis, PostgreSQL, automated testing, and shipping production web apps.',
   },
   {
     label: 'Backend & Security Engineer',
@@ -212,7 +212,7 @@ export function BriefAssistant({
                 }}
                 placeholder={
                   mode === 'ask'
-                    ? 'e.g. How did Avishek architect Free OTP Service security?'
+                    ? 'e.g. How did Avishek architect dOTPost security?'
                     : 'Paste a role summary or tech requirements (e.g. Node.js, React, Redis, PyTorch)...'
                 }
                 className="w-full resize-none border border-line bg-surface/40 px-3.5 py-2.5 text-sm text-ink placeholder:text-muted/70 focus:border-accent focus:outline-none"

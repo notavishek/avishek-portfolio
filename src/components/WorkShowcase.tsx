@@ -24,7 +24,7 @@ type FilterId = (typeof FILTERS)[number]['id'];
 function matchesFilter(project: ProjectItem, filter: FilterId): boolean {
   if (filter === 'all') return true;
   if (filter === 'systems') {
-    return ['free-otp-service', 'claude-continuity-bridge'].includes(project.slug);
+    return ['dotpost', 'claude-continuity-bridge'].includes(project.slug);
   }
   if (filter === 'web') {
     return ['typeshooter', 'cv-forge', 'mrsl-web-portal'].includes(project.slug);

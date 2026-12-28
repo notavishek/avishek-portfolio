@@ -6,6 +6,15 @@ const nextConfig: NextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
   },
+  async redirects() {
+    return [
+      {
+        source: '/projects/free-otp-service',
+        destination: '/projects/dotpost',
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

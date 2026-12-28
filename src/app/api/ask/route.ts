@@ -165,12 +165,12 @@ function deterministicGroundedAnswer(query: string, mode: 'ask' | 'match'): AskR
     };
   }
 
-  if (/\b(security|otp|hmac|test|testing|auth|redis|lockout)\b/.test(q)) {
-    const otp = PROJECTS.find((p) => p.slug === 'free-otp-service')!;
+  if (/\b(dotpost|security|otp|hmac|argon2|lua|postgres|postgresql|test|testing|auth|redis|lockout|deliverability|oauth)\b/.test(q)) {
+    const otp = PROJECTS.find((p) => p.slug === 'dotpost')!;
     const bridge = PROJECTS.find((p) => p.slug === 'claude-continuity-bridge')!;
     return {
       answer:
-        'Avishek builds security controls and automated tests directly into his backend and systems work, shown in Free OTP Service and Claude Continuity Bridge.',
+        'Avishek builds security controls and automated tests directly into his backend and systems work, shown in dOTPost and Claude Continuity Bridge.',
       bullets: [
         ...otp.highlights.slice(0, 3),
         bridge.highlights[3],
@@ -178,7 +178,7 @@ function deterministicGroundedAnswer(query: string, mode: 'ask' | 'match'): AskR
       citations: [
         { label: otp.title, href: `/projects/${otp.slug}` },
         { label: bridge.title, href: `/projects/${bridge.slug}` },
-        { label: 'Free OTP Live', href: otp.links.live!, external: true },
+        { label: 'dOTPost Live', href: otp.links.live!, external: true },
       ],
       engine: 'grounded-local',
     };
@@ -221,7 +221,7 @@ function deterministicGroundedAnswer(query: string, mode: 'ask' | 'match'): AskR
     answer: PROFILE.about,
     bullets: [
       `Experience: ${EXPERIENCE[0].role} at ${EXPERIENCE[0].organization} (${EXPERIENCE[0].period}), including delivering the MRSL Web Portal (mrsl.iiuc.ac.bd).`,
-      'Flagship builds: Free OTP Service (Express 5 + Redis + 25 tests), Claude Continuity Bridge (Zero-dep Node + Chrome MV3 SSE), TypeShooter (React 19 + 60fps Canvas + Supabase Realtime), and CV Forge (Vue 3 + Python + LaTeX).',
+      'Flagship builds: dOTPost (Express 5 + Redis Lua + PostgreSQL + 104 tests), Claude Continuity Bridge (Zero-dep Node + Chrome MV3 SSE), TypeShooter (React 19 + 60fps Canvas + Supabase Realtime), and CV Forge (Vue 3 + Python + LaTeX).',
       `Research & Education: ${EDUCATION.degree} (${EDUCATION.shortName}, ${EDUCATION.period}) with a 90,710-sample XLM-RoBERTa hate speech thesis + EDGE/CUET ML Certification.`,
     ],
     citations,

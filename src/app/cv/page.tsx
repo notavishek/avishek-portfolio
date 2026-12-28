@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 
 export default function CvPage() {
   const jsonLd = buildCvJsonLd();
-  const cvSlugs = ['free-otp-service', 'claude-continuity-bridge', 'cv-forge', 'typeshooter'];
+  const cvSlugs = ['dotpost', 'claude-continuity-bridge', 'cv-forge', 'typeshooter'];
   const featuredCvProjects = cvSlugs
     .map((slug) => PROJECTS.find((p) => p.slug === slug))
     .filter((p): p is (typeof PROJECTS)[number] => Boolean(p));
