@@ -223,6 +223,20 @@ export const PROJECTS: ProjectItem[] = [
         layer: 'core',
       },
     ],
+    screenshots: [
+      {
+        src: '/projects/dotpost-overview.png',
+        label: 'Overview & Flow',
+        alt: 'dOTPost homepage showing the 6-digit OTP verification overview and interactive Lock, Clean, Deliver, Verify delivery flow diagram',
+        caption: 'Live overview at dotpost.asf.run showcasing the 4-stage Lock, Clean, Deliver, and Verify pipeline designed for Primary Inbox delivery.',
+      },
+      {
+        src: '/projects/dotpost-studio.png',
+        label: 'Template Studio',
+        alt: 'dOTPost Template Studio with 12 built-in templates, Custom HTML option, live Desktop/360px/Dark inbox preview, and Grade A (100/100) Deliverability X-Ray',
+        caption: 'Template Studio featuring 12 built-in templates, allowlisted Custom HTML mode, live inbox preview toggles, and Grade A (100/100) Deliverability X-Ray.',
+      },
+    ],
     links: {
       live: 'https://dotpost.asf.run',
       github: 'https://github.com/notavishek/dOTPost',
